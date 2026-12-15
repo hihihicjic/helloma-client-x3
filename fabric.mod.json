@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "helloma_client_x",
+  "version": "${version}",
+  "name": "HELLOMA CLIENT X",
+  "description": "A lightweight client-side utility starter for Minecraft 1.21.8.",
+  "authors": ["HELLOMA"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.helloma.client.HellomaClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.17.2",
+    "minecraft": "~1.21.8",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
